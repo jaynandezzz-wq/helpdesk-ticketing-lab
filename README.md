@@ -129,3 +129,12 @@ Updated the GPO to apply to the correct security group and ensured proper linkag
 gpupdate /force
 gpresult /r
 
+```
+**Spiceworks Tickets**
+<img width="1583" height="860" alt="Screenshot 2026-05-06 085540" src="https://github.com/user-attachments/assets/886ae0fd-ad13-4856-9cc2-386d96cd19bc" />
+<img width="1558" height="875" alt="Screenshot 2026-05-06 085554" src="https://github.com/user-attachments/assets/498b8ae8-d549-4088-bcb9-6a75c37df9c7" />
+<img width="1584" height="870" alt="Screenshot 2026-05-06 085604" src="https://github.com/user-attachments/assets/66218d95-a6bd-4cb8-9831-ed2fdadaba61" />
+
+
+
+
